@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en-IN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A design preview of the SANTVAR menswear catalogue.">
+  <title>SANTVAR — Men's Fashion &amp; Homewear</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="shop.js" defer></script>
+</head>
+<body id="home">
+<svg class="brand-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="santvar-wordmark" viewBox="0 0 322 83">
+    <g fill="currentColor">
+      <!-- S -->
+      <path fill="var(--signal)" d="M53 15C43 10 29 15 24 23c-4 6 0 9 8 12l7 3c13 5 13 15 4 24C32 73 15 76 4 68l4-8c8 5 22 5 29-2 5-5 3-8-5-11l-8-3C10 39 9 31 17 21 25 11 43 4 58 9Z"/>
+      <!-- A -->
+      <path d="M45 70 78 17l9-3-1 9-32 48ZM77 21l9-6 6 51-9 3-5-42ZM55 54l32-8 1 8-35 8Z"/>
+      <!-- N -->
+      <path d="m94 69 15-50 9-3-15 51ZM109 20l8-4 12 36 12-39 9-2-17 55-8 2Z"/>
+      <!-- T -->
+      <path d="m146 17 47-10-3 9-45 9ZM163 19l10-3-15 51-10 4Z"/>
+      <!-- V -->
+      <path fill="var(--signal)" d="m186 21 9-5 3 43 28-49 11-4-37 64-10 3Z"/>
+      <!-- A -->
+      <path d="m211 71 35-55 9-2-2 9-32 49ZM246 21l9-7 5 53-9 3-5-43ZM223 54l32-8 1 8-35 8Z"/>
+      <!-- R -->
+      <path d="m262 69 16-53 10-3-17 54ZM277 19c20-13 38-8 37 5-1 10-12 19-28 22 5 8 11 14 21 19l-8 6c-13-6-20-14-27-25l4-7c14-1 26-7 28-13 2-5-8-8-25-1Z"/>
+    </g>
+  </symbol>
+</svg>
+  <a class="skip" href="#shop">Skip to products</a>
+  <div class="topline">SANTVAR <span></span> DESIGN DEMO</div>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="SANTVAR home"><svg viewBox="0 0 322 83" aria-hidden="true" focusable="false"><use href="#santvar-wordmark"/></svg></a>
+      <nav aria-label="Main navigation">
+        <a href="#home" class="home-link">Home</a><a href="#shop" data-category="All">Shop Men</a><a href="#shop" data-category="Homewear">Homewear</a>
+      </nav>
+      <div class="tools">
+        <button type="button" data-panel="Search" data-icon="search" aria-label="Search" title="Search"></button>
+        <button type="button" data-panel="Wishlist" data-icon="heart" aria-label="Wishlist" title="Wishlist"></button>
+        <button type="button" id="theme" aria-label="Use light theme" title="Switch theme"></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> THE EVERYDAY COLLECTION</p>
+        <h1 id="hero-title">Good clothes.<br><em>Easy days.</em></h1>
+        <p>Relaxed menswear for wherever the day takes you, including nowhere at all.</p>
+        <a class="solid" href="#shop" data-category="All">Explore the collection <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-media">
+        <img src="hero.jpg" alt="Two men in relaxed ivory and oxblood layers in a sunlit studio" fetchpriority="high">
+        <button class="hero-tag" type="button" data-product="oxblood"><small>VIEW THE LOOK</small><strong>Oxblood Twill Overshirt</strong><span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+    <section class="catalog shell" id="shop" aria-labelledby="shop-title">
+      <div class="catalog-heading">
+        <div><p class="kicker"><span></span> SHOP MEN</p><h2 id="shop-title">The Wardrobe</h2></div>
+        <label class="sort">Sort within groups
+          <select id="sort"><option value="featured">Featured</option><option value="name">Name, A to Z</option></select>
+        </label>
+      </div>
+      <div class="filter-line"><div id="filters" aria-label="Product categories"></div><p id="result-count" aria-live="polite"></p></div>
+      <div id="grid" class="product-groups"></div>
+      <noscript><p>Enable JavaScript in your browser to browse the catalogue.</p></noscript>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-main">
+      <div><a class="brand footer-brand" href="#home" aria-label="SANTVAR home"><svg viewBox="0 0 322 83" aria-hidden="true" focusable="false"><use href="#santvar-wordmark"/></svg></a><p>Men’s fashion &amp; homewear</p></div>
+    </div>
+    <div class="footer-bottom shell"><span>© <span id="year"></span> SANTVAR</span><span>Catalogue design preview</span></div>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" class="close" data-icon="close" aria-label="Close"></button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div id="notice" role="status" class="notice"></div>
+</body>
+</html>
